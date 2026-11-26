@@ -31,6 +31,10 @@ medians.
 \description{
 A function for computing the rolling and expanding medians of time-series data.
 }
+\details{
+The online algorithm is used for equal \code{weights}, otherwise an error is given if
+\code{online} is \code{TRUE}.
+}
 \examples{
 n <- 15
 x <- rnorm(n)
@@ -45,8 +49,6 @@ roll_median(x, width = 5, min_obs = 1)
 # expanding medians with partial windows
 roll_median(x, width = n, min_obs = 1)
 
-\dontrun{
 # expanding medians with partial windows and weights
-roll_median(x, width = n, min_obs = 1, weights = weights)
-}
+roll_median(x, width = n, min_obs = 1, weights = weights, online = FALSE)
 }

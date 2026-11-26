@@ -37,6 +37,9 @@ A function for computing the rolling and expanding quantiles of time-series data
 \details{
 The methodology for computing the quantiles is based on the inverse of the empirical
 distribution function with averaging at discontinuities (see "Definition 2" in Hyndman and Fan, 1996).
+
+The online algorithm is used for equal \code{weights}, otherwise an error is given if
+\code{online} is \code{TRUE}, unless \code{p} is zero or one.
 }
 \examples{
 n <- 15
@@ -52,12 +55,10 @@ roll_quantile(x, width = 5, min_obs = 1)
 # expanding quantiles with partial windows
 roll_quantile(x, width = n, min_obs = 1)
 
-\dontrun{
 # expanding quantiles with partial windows and weights
-roll_quantile(x, width = n, min_obs = 1, weights = weights)
-}
+roll_quantile(x, width = n, min_obs = 1, weights = weights, online = FALSE)
 }
 \references{
-Hyndman, R.J. and Fan, Y. (1996). "Sample quantiles in statistical packages."
-\emph{American Statistician}, 50(4), 361-365.
+Hyndman, R.J. and Fan, Y. (1996). "Sample Quantiles in Statistical Packages."
+\emph{The American Statistician}, 50(4), 361-365. \doi{10.1080/00031305.1996.10473566}
 }

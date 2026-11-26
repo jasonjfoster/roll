@@ -41,6 +41,11 @@ An object is the same class and dimension (with an added column for the intercep
 \description{
 A function for computing the rolling and expanding linear models of time-series data.
 }
+\details{
+\code{complete_obs = FALSE} is not supported, so a warning is given and the argument is
+ignored. The online algorithm is used for equal or exponential decay \code{weights}, otherwise the
+offline algorithm is used with a warning if \code{online} is \code{TRUE}.
+}
 \examples{
 n <- 15
 x <- rnorm(n)

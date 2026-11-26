@@ -31,6 +31,10 @@ means.
 \description{
 A function for computing the rolling and expanding means of time-series data.
 }
+\details{
+The online algorithm is used for equal or exponential decay \code{weights}, otherwise the
+offline algorithm is used with a warning if \code{online} is \code{TRUE}.
+}
 \examples{
 n <- 15
 x <- rnorm(n)

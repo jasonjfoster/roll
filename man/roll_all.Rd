@@ -37,8 +37,8 @@ x <- rnorm(n)
 roll_all(x < 0, width = 5)
 
 # rolling all with partial windows
-roll_all(x < 0, width = 5)
+roll_all(x < 0, width = 5, min_obs = 1)
 
 # expanding all with partial windows
-roll_all(x < 0, width = n)
+roll_all(x < 0, width = n, min_obs = 1)
 }

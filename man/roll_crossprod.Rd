@@ -2,7 +2,7 @@
 % Please edit documentation in R/roll.R
 \name{roll_crossprod}
 \alias{roll_crossprod}
-\title{Rolling Crossproducts}
+\title{Rolling Cross-Products}
 \usage{
 roll_crossprod(x, y = NULL, width, weights = rep(1, width),
   center = FALSE, scale = FALSE, min_obs = width, complete_obs = TRUE,
@@ -34,10 +34,14 @@ if \code{FALSE} then pairwise is used.}
 \item{online}{logical. Process observations using an online algorithm.}
 }
 \value{
-A cube with each slice the rolling and expanding crossproducts.
+A cube with each slice the rolling and expanding cross-products.
 }
 \description{
-A function for computing the rolling and expanding crossproducts of time-series data.
+A function for computing the rolling and expanding cross-products of time-series data.
+}
+\details{
+The online algorithm is used for equal or exponential decay \code{weights}, otherwise the
+offline algorithm is used with a warning if \code{online} is \code{TRUE}.
 }
 \examples{
 n <- 15
@@ -45,15 +49,15 @@ x <- rnorm(n)
 y <- rnorm(n)
 weights <- 0.9 ^ (n:1)
 
-# rolling crossproducts with complete windows
+# rolling cross-products with complete windows
 roll_crossprod(x, y, width = 5)
 
-# rolling crossproducts with partial windows
+# rolling cross-products with partial windows
 roll_crossprod(x, y, width = 5, min_obs = 1)
 
-# expanding crossproducts with partial windows
+# expanding cross-products with partial windows
 roll_crossprod(x, y, width = n, min_obs = 1)
 
-# expanding crossproducts with partial windows and weights
+# expanding cross-products with partial windows and weights
 roll_crossprod(x, y, width = n, min_obs = 1, weights = weights)
 }

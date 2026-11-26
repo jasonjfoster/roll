@@ -1724,7 +1724,7 @@ SEXP roll_crossprod_z(const SEXP& x, const SEXP& y,
       arma_any_na.fill(0);
     }
     
-    // compute rolling crossproducts
+    // compute rolling cross-products
     if (status && online) {
       
       if (symmetric) {
@@ -1819,7 +1819,7 @@ SEXP roll_crossprod_z(const SEXP& x, const SEXP& y,
       arma_any_na.fill(0);
     }
     
-    // compute rolling crossproducts
+    // compute rolling cross-products
     if (status && online) {
       
       roll::RollCrossProdOnlineMatXY roll_crossprod_online(xx, yyy, n, n_rows_xy, n_cols_x, n_cols_y, width,
@@ -1884,7 +1884,7 @@ SEXP roll_crossprod_z(const SEXP& x, const SEXP& y,
       arma_any_na.fill(0);
     }
     
-    // compute rolling crossproducts
+    // compute rolling cross-products
     if (status && online) {
       
       roll::RollCrossProdOnlineMatXY roll_crossprod_online(xxx, yy, n, n_rows_xy, n_cols_x, n_cols_y, width,
@@ -1936,7 +1936,7 @@ SEXP roll_crossprod_z(const SEXP& x, const SEXP& y,
     // otherwise check argument for errors
     roll::check_pos_int(min_obs, "min_obs");
     
-    // compute rolling crossproducts
+    // compute rolling cross-products
     if (status && online) {
       
       if (symmetric) {
@@ -2065,7 +2065,7 @@ List roll_lm_z(const SEXP& x, const NumericVector& y,
       
     }
     
-    // compute rolling crossproducts
+    // compute rolling cross-products
     if (status && online) {
       
       roll::RollCrossProdOnlineMatXX roll_cov_online(data, n, n_rows_xy, n_cols_x, width,
@@ -2163,7 +2163,7 @@ List roll_lm_z(const SEXP& x, const NumericVector& y,
       
     }
     
-    // compute rolling crossproducts
+    // compute rolling cross-products
     if (status && online) {
       
       roll::RollCrossProdOnlineMatXX roll_cov_online(data, n, n_rows_xy, n_cols_x, width,

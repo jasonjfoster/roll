@@ -39,14 +39,17 @@ scaling and centering.
 A function for computing the rolling and expanding scaling and centering of time-series data.
 }
 \details{
-If \code{center} is \code{TRUE} then centering is done by subtracting the weighted mean from 
-each variable, if \code{FALSE} then zero is used. After centering, if \code{scale} is \code{TRUE} then 
-scaling is done by dividing by the weighted standard deviation for each variable if \code{center} is 
-\code{TRUE}, and the root mean square otherwise. If \code{scale} is \code{FALSE} then no scaling is 
+If \code{center} is \code{TRUE} then centering is done by subtracting the weighted mean from
+each variable, if \code{FALSE} then zero is used. After centering, if \code{scale} is \code{TRUE} then
+scaling is done by dividing by the weighted standard deviation for each variable if \code{center} is
+\code{TRUE}, and the root mean square otherwise. If \code{scale} is \code{FALSE} then no scaling is
 done.
 
 The denominator used gives an unbiased estimate of the standard deviation,
 so if the weights are the default then the divisor \code{n - 1} is obtained.
+
+The online algorithm is used for equal or exponential decay \code{weights}, otherwise the offline
+algorithm is used with a warning if \code{online} is \code{TRUE}.
 }
 \examples{
 n <- 15

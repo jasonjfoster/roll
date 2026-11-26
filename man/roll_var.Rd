@@ -38,6 +38,9 @@ A function for computing the rolling and expanding variances of time-series data
 \details{
 The denominator used gives an unbiased estimate of the variance,
 so if the weights are the default then the divisor \code{n - 1} is obtained.
+
+The online algorithm is used for equal or exponential decay \code{weights}, otherwise the offline
+algorithm is used with a warning if \code{online} is \code{TRUE}.
 }
 \examples{
 n <- 15
