@@ -15,7 +15,7 @@ The default algorithm in the 'roll' package is an online algorithm that, as obse
 * **Time-varying relationships**: rolling variances, covariances, correlations, and linear regressions between variables
 * **Feature engineering**: rolling z-scores for forecasting and signal construction
 
-The package supports rolling and expanding windows, weights, and handling of missing values via the min_obs, complete_obs, and na_restore arguments. The implementation uses 'RcppParallel' to parallelize the online algorithms across columns and the offline algorithms across windows.
+The package supports rolling and expanding windows, weights, and handling of missing values via the `min_obs`, `complete_obs`, and `na_restore` arguments. The implementation uses 'RcppParallel' to parallelize the online algorithms across columns and the offline algorithms across windows.
 
 ## Installation
 
