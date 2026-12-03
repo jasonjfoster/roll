@@ -1,7 +1,7 @@
 Type: Package
 Package: roll
 Title: Rolling and Expanding Statistics
-Version: 1.2.2
+Version: 1.2.3
 Authors@R: 
     person("Jason", "Foster", , "jason.j.foster@gmail.com", role = c("aut", "cre"))
 Description: Fast and efficient computation of rolling and expanding
